@@ -9,7 +9,7 @@ const packages = [
     description: "Fall in love under the stars with this celestial-themed setup that feels straight out of a fairytale. Featuring a glowing moon backdrop, a twinkling light path, heart balloons, and a garden of soft white blooms — this setup is perfect for a magical date night, dreamy proposal, or anniversary celebration.",
     price: 49000,
     originalPrice: 50000,
-    image: "/To the moon.jpeg",
+    image: "/tothemoon.jpeg",
     category: "proposal",
     features: ["Glowing Moon Backdrop", "Twinkling Light Path", "Heart Balloons", "Soft White Blooms", "Celestial Decorations", "Professional Setup"]
   },
@@ -19,7 +19,7 @@ const packages = [
     description: "Looking for something intimate, cozy, and magical? This warm boho-inspired setup under the stars features soft cushions, dreamy fairy lights, rustic lanterns, and a romantic low table — perfect for a heart-to-heart evening with your special someone.",
     price: 19000,
     originalPrice: 20000,
-    image: "/Boho Bliss Date Setup.jpeg",
+    image: "/bohoBlissDateSetup.jpeg",
     category: "romantic",
     features: ["Soft Cushions", "Dreamy Fairy Lights", "Rustic Lanterns", "Romantic Low Table", "Boho Decorations", "Cozy Atmosphere"]
   },
@@ -29,7 +29,7 @@ const packages = [
     description: "Can't take them to Paris? Let us bring Paris to you! This romantic setup features a glowing Eiffel Tower, rose petals, candle-lit pathways, fairy lights, and heart balloons — creating the perfect 'City of Love' vibe right here.",
     price: 18299,
     originalPrice: 19299,
-    image: "/La Paris.jpeg",
+    image: "/laParis.jpeg",
     category: "romantic",
     features: ["Glowing Eiffel Tower", "Rose Petals", "Candle-lit Pathways", "Fairy Lights", "Heart Balloons", "Parisian Theme"]
   },
@@ -39,7 +39,7 @@ const packages = [
     description: "When love deserves a moment as grand as the feeling itself... this is where the magic begins. Set under the stars, this luxurious setup features a rose-petal aisle, glowing candles, romantic heart balloons, and a glowing 'MARRY ME' marquee — all leading to a candlelit cabana made just for two.",
     price: 17500,
     originalPrice: 18500,
-    image: "/Cabana in the garden.jpeg",
+    image: "/cabanainthegarden.jpeg",
     category: "proposal",
     features: ["Rose-petal Aisle", "Glowing Candles", "MARRY ME Marquee", "Candlelit Cabana", "Heart Balloons", "Luxury Setup"]
   },
@@ -49,7 +49,7 @@ const packages = [
     description: "Step into a fairytale evening designed just for two. Under the grand palm tree dressed in golden lights, cascading florals, and balloons, this enchanting date setup creates the perfect backdrop for heartfelt conversations, laughter, and unforgettable memories.",
     price: 11500,
     originalPrice: 12500,
-    image: "/Date under the Tree.jpeg",
+    image: "/dateundertheTree.jpeg",
     category: "romantic",
     features: ["Golden Tree Lights", "Cascading Florals", "Rose-petal Aisle", "Glowing Lanterns", "White Umbrellas", "Cozy Seating"]
   }
